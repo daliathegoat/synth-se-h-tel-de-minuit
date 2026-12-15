@@ -2,7 +2,7 @@
 projet synthèse
 # L'Hôtel de minuit
 
-Phrase choc : Tu as surveillé l'hôtel toute la nuit, mais l'horreur se cachait déjà a l'intérieur sans que tu ne le saches.
+Phrase choc : Tu pensais surveiller un hôtel vide ce soir là, jusqu'à ce qu'une présence paranormale franchisse la porte.
 
 - Type de projet : installation immersive et interactive
 - Auteur : Dalia
