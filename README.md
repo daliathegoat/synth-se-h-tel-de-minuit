@@ -58,8 +58,8 @@ Ce projet reproduit la tension de jeux vidéos de surveillance (ex : Five Nights
 
 
 
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : 
-    - Quel est le lien avec le projet? ...
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : couleurs sombres et fades
+    - Quel est le lien avec le projet? les pièces de l'hôtel. C'est sombre et glauque. Angoissant car on est dans la peau du gardien.
 - Typographies (au moins 2 graisses, pour la signalisation et les consignes) : Une typographie pixel et typographie courrier
     - Quel est le lien avec le projet? Pour la typo pixel : les messages sur l'ordinateur. Pour la typographie courrier : les lettres retrouvés
 - Ambiance sonore et lumineuse : très sombre, éclairé uniquement par les lumières des écrans et de quelques lampes placés à travers l'hôtel. 
