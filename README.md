@@ -136,6 +136,6 @@ Ce projet reproduit la tension de jeux vidéos de surveillance (ex : Five Nights
 
 ## 8. Sources et crédits
 
-- « Titre de l'image », par ..., [Source](lien), [Licence](lien)
+- « Titre de l'image », par Pinterest, [Source](lien), [Licence](lien)
 - « Titre du son », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
+- Contenu généré par IA : outil et version, requête utilisée : ChatGPT pour les images de la maquette
