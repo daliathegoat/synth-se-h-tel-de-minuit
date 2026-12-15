@@ -50,8 +50,9 @@ Ce projet reproduit la tension de jeux vidéos de surveillance (ex : Five Nights
 ## 3. La direction artistique (moodboard)
 
 <img width="736" height="736" alt="télécharger (24)" src="https://github.com/user-attachments/assets/55d845c2-eeab-4a4f-8f95-77639d826021" />
-![Uploading 👁️.jpeg…]()
-<img width="736" height="981" alt="👁️" src="https://github.com/user-attachments/assets/f841171f-6434-4166-a6d0-2db81009dc0b" />
+<img width="736" height="981" alt="👁️" src="https://github.com/user-attachments/assets/f841171f-6434-4166-a6d0-2db81009dc0b" /><img width="736" height="736" alt="télécharger (24)" src="https://github.com/user-attachments/assets/1a821f22-6ebf-452c-9ce8-584336054409" />
+<img width="736" height="736" alt="télécharger (25)" src="https://github.com/user-attachments/assets/ceaa14b4-f6ae-4dd4-8104-ea148cb90b47" />
+
 
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : 
     - Quel est le lien avec le projet? ...
