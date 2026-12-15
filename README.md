@@ -68,15 +68,15 @@ Ce projet reproduit la tension de jeux vidéos de surveillance (ex : Five Nights
 
 - Plan du lieu et parcours du visiteur :
 
-Insérez l'image ici
+<img width="1672" height="941" alt="Plan d’hôtel et scénario d’interaction" src="https://github.com/user-attachments/assets/73e493a2-b6ba-48da-b406-06d0004686b9" />
 
 - Scénario d'interaction (diagramme de flux : action du visiteur → réaction de l'installation) :
 
-Insérez l'image ici
+<img width="1672" height="941" alt="Arbre de décision dans l’ombre (1)" src="https://github.com/user-attachments/assets/7f864b44-01f7-4736-8884-ef52d7987cab" />
 
 - Montage visuel de l'installation en situation :
 
-Insérez l'image ici
+<img width="1672" height="941" alt="Couloir d’hôtel abandonné et inquiétant" src="https://github.com/user-attachments/assets/ab0b5831-3a81-45d4-ac8d-32887a4d4c66" />
 
 ## 5. Le plan de développement
 
